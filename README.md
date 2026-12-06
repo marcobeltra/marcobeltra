@@ -10,44 +10,52 @@ My independent research explores the intersection of financial modelling, statis
 
 ## Selected Projects
 
-<p>
-  <img align="left" width="144" height="144" src="assets/profile/market-data.png" alt="Market Data Research Lab — conceptual project illustration">
-  <strong>Market Data Research Lab</strong><br>
-  <sub>FINANCIAL ENGINEERING &amp; QUANTITATIVE RESEARCH</sub><br><br>
-  Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.<br><br>
-  <sub>Python · Financial Modelling · Data Engineering</sub>
-</p>
-<br clear="left">
-
----
-
-<p>
-  <img align="left" width="144" height="144" src="assets/profile/bayesian-optimization.png" alt="Bayesian Optimization Research Lab — conceptual project illustration">
-  <strong>Bayesian Optimization Research Lab</strong><br>
-  <sub>STATISTICAL LEARNING &amp; SEQUENTIAL OPTIMIZATION</sub><br><br>
-  Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.<br><br>
-  <sub>Python · Bayesian ML · Systematic Investing</sub>
-</p>
-<br clear="left">
-
----
-
-<p>
-  <img align="left" width="144" height="144" src="assets/profile/ma-predictive.png" alt="M&amp;A Predictive Research — conceptual project illustration">
-  <strong>M&amp;A Predictive Research</strong><br>
-  <sub>EMPIRICAL CORPORATE FINANCE</sub><br><br>
-  Machine learning applied to corporate takeover prediction and empirical financial modelling.<br><br>
-  <sub>Machine Learning · M&amp;A · Econometrics</sub>
-</p>
-<br clear="left">
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <img src="assets/profile/market-data.png" width="144" height="144" alt="Market Data Research Lab — conceptual illustration">
+    </td>
+    <td valign="middle">
+      <strong>Market Data Research Lab</strong><br>
+      <sub>FINANCIAL ENGINEERING &amp; QUANTITATIVE RESEARCH</sub><br><br>
+      Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.<br><br>
+      <code>Python</code> <code>Financial Modelling</code> <code>Data Engineering</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <img src="assets/profile/bayesian-optimization.png" width="144" height="144" alt="Bayesian Optimization Research Lab — conceptual illustration">
+    </td>
+    <td valign="middle">
+      <strong>Bayesian Optimization Research Lab</strong><br>
+      <sub>STATISTICAL LEARNING &amp; SEQUENTIAL OPTIMIZATION</sub><br><br>
+      Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.<br><br>
+      <code>Python</code> <code>Bayesian ML</code> <code>Systematic Investing</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <img src="assets/profile/ma-predictive.png" width="144" height="144" alt="M&amp;A Predictive Research — conceptual illustration">
+    </td>
+    <td valign="middle">
+      <strong>M&amp;A Predictive Research</strong><br>
+      <sub>EMPIRICAL CORPORATE FINANCE</sub><br><br>
+      Machine learning applied to corporate takeover prediction and empirical financial modelling.<br><br>
+      <code>Machine Learning</code> <code>M&amp;A</code> <code>Econometrics</code>
+    </td>
+  </tr>
+</table>
 
 ## Research Interests
 
-- Quantitative Finance & Systematic Investing
-- Asset Pricing & Portfolio Management
-- Machine Learning & Financial Econometrics
-- Derivatives & Risk Analytics
-- Computational Finance
+**Core Finance**<br>
+`Quantitative Finance` · `Systematic Investing` · `Asset Pricing` · `Portfolio Management`
+
+**Statistical Learning**<br>
+`Machine Learning` · `Financial Econometrics` · `Bayesian Optimization` · `Predictive Modelling`
+
+**Markets & Risk**<br>
+`Derivatives` · `Risk Analytics` · `Computational Finance`
 
 ## Technical Toolkit
 
@@ -63,6 +71,8 @@ My independent research explores the intersection of financial modelling, statis
 **Research Workflow**<br>
 `Jupyter` · `Git`
 
----
+## Connect
 
-[LinkedIn](https://www.linkedin.com/in/marco-beltramin)
+<a href="https://www.linkedin.com/in/marco-beltramin"><img src="assets/profile/linkedin.png" width="264" height="61" alt="LinkedIn — view professional profile"></a>
+
+Professional profile, academic background and selected research updates.
