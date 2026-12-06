@@ -18,8 +18,7 @@ My independent research explores the intersection of financial modelling, statis
     <td valign="middle">
       <strong>Market Data Research Lab</strong><br>
       <sub>FINANCIAL ENGINEERING &amp; QUANTITATIVE RESEARCH</sub><br><br>
-      Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.<br><br>
-      <code>Python</code> <code>Financial Modelling</code> <code>Data Engineering</code>
+      Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.
     </td>
   </tr>
   <tr>
@@ -29,8 +28,7 @@ My independent research explores the intersection of financial modelling, statis
     <td valign="middle">
       <strong>Bayesian Optimization Research Lab</strong><br>
       <sub>STATISTICAL LEARNING &amp; SEQUENTIAL OPTIMIZATION</sub><br><br>
-      Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.<br><br>
-      <code>Python</code> <code>Bayesian ML</code> <code>Systematic Investing</code>
+      Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.
     </td>
   </tr>
   <tr>
@@ -40,36 +38,37 @@ My independent research explores the intersection of financial modelling, statis
     <td valign="middle">
       <strong>M&amp;A Predictive Research</strong><br>
       <sub>EMPIRICAL CORPORATE FINANCE</sub><br><br>
-      Machine learning applied to corporate takeover prediction and empirical financial modelling.<br><br>
-      <code>Machine Learning</code> <code>M&amp;A</code> <code>Econometrics</code>
+      Machine learning applied to corporate takeover prediction and empirical financial modelling.
     </td>
   </tr>
 </table>
 
 ## Research Interests
 
-**Core Finance**<br>
-`Quantitative Finance` · `Systematic Investing` · `Asset Pricing` · `Portfolio Management`
+<p>
+  <img align="left" width="42" height="42" src="assets/profile/interest-finance.png" alt="">
+  <strong>Quantitative Finance &amp; Investment Research</strong><br>
+  Systematic Investing · Asset Pricing · Portfolio Management
+</p>
+<br clear="left">
 
-**Statistical Learning**<br>
-`Machine Learning` · `Financial Econometrics` · `Bayesian Optimization` · `Predictive Modelling`
+<p>
+  <img align="left" width="42" height="42" src="assets/profile/interest-learning.png" alt="">
+  <strong>Machine Learning &amp; Statistical Methods</strong><br>
+  Financial Econometrics · Bayesian Optimization · Predictive Modelling
+</p>
+<br clear="left">
 
-**Markets & Risk**<br>
-`Derivatives` · `Risk Analytics` · `Computational Finance`
+<p>
+  <img align="left" width="42" height="42" src="assets/profile/interest-risk.png" alt="">
+  <strong>Financial Markets &amp; Risk</strong><br>
+  Derivatives · Risk Analytics · Computational Finance
+</p>
+<br clear="left">
 
 ## Technical Toolkit
 
-**Scientific Computing**<br>
-`Python` · `NumPy` · `pandas` · `SciPy`
-
-**Machine Learning**<br>
-`scikit-learn` · `TensorFlow`
-
-**Data Engineering**<br>
-`SQL` · `DuckDB` · `Parquet`
-
-**Research Workflow**<br>
-`Jupyter` · `Git`
+<img src="assets/profile/technical-toolkit.png" width="720" alt="Technical Toolkit. Computation: Python, NumPy, pandas, SciPy. Statistical Learning: scikit-learn, TensorFlow. Data Engineering: SQL, DuckDB, Parquet. Research Tools: Jupyter, Git.">
 
 ## Connect
 
