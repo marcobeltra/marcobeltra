@@ -10,11 +10,36 @@ My independent research explores the intersection of financial modelling, statis
 
 ## Selected Projects
 
-| Project | Research focus |
-| :--- | :--- |
-| **Market Data Research Lab** | Multi-asset quantitative research, derivatives analytics, financial modelling and data engineering. |
-| **Bayesian Optimization Research Lab** | Sequential optimization, systematic investment strategies and out-of-sample generalization. |
-| **M&A Predictive Research** | Machine learning applied to corporate takeover prediction. |
+<p>
+  <img align="left" width="144" height="144" src="assets/profile/market-data.png" alt="Market Data Research Lab — conceptual project illustration">
+  <strong>Market Data Research Lab</strong><br>
+  <sub>FINANCIAL ENGINEERING &amp; QUANTITATIVE RESEARCH</sub><br><br>
+  Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.<br><br>
+  <sub>Python · Financial Modelling · Data Engineering</sub>
+</p>
+<br clear="left">
+
+---
+
+<p>
+  <img align="left" width="144" height="144" src="assets/profile/bayesian-optimization.png" alt="Bayesian Optimization Research Lab — conceptual project illustration">
+  <strong>Bayesian Optimization Research Lab</strong><br>
+  <sub>STATISTICAL LEARNING &amp; SEQUENTIAL OPTIMIZATION</sub><br><br>
+  Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.<br><br>
+  <sub>Python · Bayesian ML · Systematic Investing</sub>
+</p>
+<br clear="left">
+
+---
+
+<p>
+  <img align="left" width="144" height="144" src="assets/profile/ma-predictive.png" alt="M&amp;A Predictive Research — conceptual project illustration">
+  <strong>M&amp;A Predictive Research</strong><br>
+  <sub>EMPIRICAL CORPORATE FINANCE</sub><br><br>
+  Machine learning applied to corporate takeover prediction and empirical financial modelling.<br><br>
+  <sub>Machine Learning · M&amp;A · Econometrics</sub>
+</p>
+<br clear="left">
 
 ## Research Interests
 
@@ -26,12 +51,17 @@ My independent research explores the intersection of financial modelling, statis
 
 ## Technical Toolkit
 
-| Area | Tools |
-| :--- | :--- |
-| Scientific computing | Python · NumPy · pandas · SciPy |
-| Machine learning | scikit-learn · TensorFlow |
-| Data engineering | SQL · DuckDB · Parquet |
-| Research workflow | Jupyter · Git |
+**Scientific Computing**<br>
+`Python` · `NumPy` · `pandas` · `SciPy`
+
+**Machine Learning**<br>
+`scikit-learn` · `TensorFlow`
+
+**Data Engineering**<br>
+`SQL` · `DuckDB` · `Parquet`
+
+**Research Workflow**<br>
+`Jupyter` · `Git`
 
 ---
 
