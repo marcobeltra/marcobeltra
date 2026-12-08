@@ -2,9 +2,9 @@
 
 **Quantitative Finance · Investment Research · Machine Learning**
 
-MSc Finance graduate from Bocconi University, with a strong interest in quantitative finance, investment research and applied machine learning.
+MSc Finance graduate from Bocconi University, focused on quantitative finance, investment research and applied machine learning.
 
-My independent research explores the intersection of financial modelling, statistical learning and reproducible computational methods.
+My work combines financial modelling, statistical learning and software engineering to develop quantitative analytical tools and investigate financial problems through rigorous computational methods.
 
 ---
 
@@ -13,8 +13,9 @@ My independent research explores the intersection of financial modelling, statis
 <p>
   <img align="left" src="assets/profile/market-data.png" width="144" height="144" alt="Market Data Research Lab — conceptual illustration">
   <strong>Market Data Research Lab</strong><br>
-  <sub>FINANCIAL ENGINEERING &amp; QUANTITATIVE RESEARCH</sub><br><br>
-  Multi-asset research, derivatives analytics, portfolio modelling and financial data infrastructure.
+  <sub>FINANCIAL SOFTWARE &amp; QUANTITATIVE ANALYTICS</sub><br><br>
+  Multi-asset financial software integrating market data infrastructure, derivatives analytics, portfolio modelling and quantitative validation. (Public demo: synthetic data.)<br>
+  <a href="https://github.com/marcobeltra/market-data-research-lab"><strong>View repository →</strong></a>
 </p>
 <br clear="left">
 
@@ -24,7 +25,8 @@ My independent research explores the intersection of financial modelling, statis
   <img align="left" src="assets/profile/bayesian-optimization.png" width="144" height="144" alt="Bayesian Optimization Research Lab — conceptual illustration">
   <strong>Bayesian Optimization Research Lab</strong><br>
   <sub>STATISTICAL LEARNING &amp; SEQUENTIAL OPTIMIZATION</sub><br><br>
-  Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.
+  Gaussian processes, financial strategy selection, search efficiency and out-of-sample generalization.<br>
+  <a href="https://github.com/marcobeltra/bayesian-strategy-optimization"><strong>View repository →</strong></a>
 </p>
 <br clear="left">
 
@@ -34,7 +36,8 @@ My independent research explores the intersection of financial modelling, statis
   <img align="left" src="assets/profile/ma-predictive.png" width="144" height="144" alt="M&amp;A Predictive Research — conceptual illustration">
   <strong>M&amp;A Predictive Research</strong><br>
   <sub>EMPIRICAL CORPORATE FINANCE</sub><br><br>
-  Machine learning applied to corporate takeover prediction and empirical financial modelling.
+  Machine learning applied to corporate takeover prediction and empirical financial modelling.<br>
+  <a href="https://github.com/marcobeltra/ma-predictive-research"><strong>View repository →</strong></a>
 </p>
 <br clear="left">
 
